@@ -1,0 +1,267 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    padding: 20px;
+    background-color: #3D191C;
+    position: sticky;
+    top: 0;
+}
+
+#menu-logo p {
+    font-size: 30px;
+    margin-left: 20px;
+    font-weight: 700;
+}
+
+#menu-link {
+    display: flex;
+    gap: 40px;
+    font-size: 18px;
+    align-items: center;
+}
+
+#menu-link a {
+    text-decoration: none;
+    color: white;
+}
+
+#menu-link a:hover {
+    background-color: #FFA500;
+    padding: 8px 18px;
+    border-radius: 25px;
+}
+
+
+.hero {
+    background-image: url('final-main.png');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    padding-left: 120px;
+}
+
+.main-text {
+    font-family: 'Pacifico';
+    font-size: 40px;
+    color: #FFA500;
+}
+
+#main-one {
+    font-size: 45px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.button {
+    margin-top: 25px;
+}
+
+#btn1, #btn2 {
+    height: 50px;
+    width: 150px;
+    border-radius: 50px;
+    font-size: 16px;
+    border: none;
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+#btn1 {
+    background-color: #FFA500;
+}
+
+#btn1:hover {
+    background-color: #3D191C;
+    border: 2px solid white;
+    color: white;
+}
+
+#btn2 {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+#btn2:hover {
+    background-color: #FFA500;
+    border: 2px solid #FFA500;
+    color: white;
+}
+
+
+.about-us {
+    background: white;
+    color: black;
+    padding: 80px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 700px;
+}
+
+#about-img {
+    width: 420px;
+    height: 420px;
+    background-image: url('Hero-about.png');
+    background-position: center;
+    background-size: cover;
+    border-radius: 50%;
+}
+
+.about-text {
+    width: 50%;
+    text-align: left;
+}
+
+.about-text h1 {
+    border-bottom: 4px solid goldenrod;
+    display: inline-block;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+.about-icons{
+    margin-top: 20px;
+}
+.about-icons a {
+    color: black;
+    margin-right: 15px;
+    transition: .3s;
+}
+
+.about-icons a:hover {
+    color: goldenrod;
+}
+
+
+.our-menu {
+    background-color: #454545;
+    color: white;
+    text-align: center;
+    padding: 60px 10%;
+    height: 700px;
+}
+
+.menu-one, .menu-two {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+
+.box {
+    width: 30%;
+}
+
+
+.contact-section {
+    background: white;
+    padding: 50px 10%;
+    color: black;
+    height: 600px;
+}
+
+.title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.underline {
+    width: 60px;
+    height: 4px;
+    background: #d67c35;
+    margin: 10px auto 30px auto;
+    border-radius: 5px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.contact-info {
+    width: 45%;
+}
+
+.contact-info p {
+    margin-bottom: 12px;
+}
+
+.contact-info i {
+    margin-right: 10px;
+}
+
+.contact-form {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid #333;
+}
+
+.contact-form textarea {
+    height: 120px;
+    resize: none;
+}
+
+.contact-form button {
+    width: 120px;
+    padding: 10px;
+    background: #4d1d1d;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+
+.footer {
+    background: #1a1a1a;
+    color: #ccc;
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-icons a {
+    margin-left: 18px;
+    color: #fff;
+    font-size: 20px;
+    text-decoration: none;
+
+    display: inline-flex;
+    width: 32px;
+    height: 32px;
+    background: #333;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+
+    transition: .3s;
+}
+
+.footer-icons a:hover {
+    background: #555;
+}
